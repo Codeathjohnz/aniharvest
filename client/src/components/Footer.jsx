@@ -18,6 +18,7 @@ export default function Footer() {
           <Link to="/market?category=vegetables">Vegetables</Link>
           <Link to="/market?category=fruits">Fruits</Link>
           <Link to="/market?organic=1">Organic Picks</Link>
+          <Link to="/css">CSS Showcase</Link>
         </div>
         <div>
           <h4>For Farmers</h4>

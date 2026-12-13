@@ -17,6 +17,7 @@ import Profile from './pages/Profile.jsx';
 import Wallet from './pages/Wallet.jsx';
 import Farms from './pages/Farms.jsx';
 import FarmStore from './pages/FarmStore.jsx';
+import CssShowcase from './pages/CssShowcase.jsx';
 import FarmerHome from './pages/FarmerHome.jsx';
 import BuyerHome from './pages/BuyerHome.jsx';
 
@@ -53,6 +54,7 @@ export default function App() {
           <Route path="/product/:id" element={<ProductDetail />} />
           <Route path="/farms" element={<Farms />} />
           <Route path="/farm/:id" element={<FarmStore />} />
+          <Route path="/css" element={<CssShowcase />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />

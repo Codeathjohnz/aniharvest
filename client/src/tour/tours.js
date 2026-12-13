@@ -132,6 +132,12 @@ const TOURS = {
     HELP,
   ],
 
+  css: [
+    { target: '#transitions', emoji: '✨', title: 'Transitions', text: 'Hover these demos: a transition smoothly animates between two states.' },
+    { target: '#animations', emoji: '🎬', title: 'Animations', text: '@keyframes animations play on their own. Tap Replay to restart the one-time ones.' },
+    { target: '#pseudo', emoji: '🎯', title: 'Pseudo-classes', text: 'Styles based on state or position: :hover, :focus, :checked, :nth-child and more.' },
+  ],
+
   profile: [
     { target: '.profile form', emoji: '🙂', title: 'Your details', text: 'Keep your phone and address up to date — they are used at checkout and for deliveries.' },
     { target: '[data-tour="reset-guides"]', emoji: '💡', title: 'Replay all guides', text: 'Want the bubble tips again on every page? Tap here.' },
